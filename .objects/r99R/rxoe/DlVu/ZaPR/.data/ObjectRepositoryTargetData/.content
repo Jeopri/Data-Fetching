@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0IJbvw8sgUSQ3TXG9lUPaQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/controlpanel.php" CVScreenId="29d26404-3575-421d-a1a9-d0773f35b4b5" CvElementArea="1398, 534, 134, 137" CvType="Button" DesignTimeRectangle="1445, 557, 40, 40" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                                                                                                                                                                                          Product Transaction Ranking 商品交易排名                                                                                      ' parentid='prod-report' tag='IMG' /&gt;" Guid="83c73982-a067-4ee4-befc-1753e2e89067" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Control Panel 控制板面' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="29d26404-3575-421d-a1a9-d0773f35b4b5" CvElementArea="1398, 534, 134, 137" CvType="Button" DesignTimeRectangle="1400, 607, 131, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                     Product Transaction Ranking 商品交易排名                                ' class='pic-menu-caption' parentid='prod-report' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='Product Transaction Ranking 商品交易排名' /&gt;" Guid="28ff0326-9d55-49d4-b74e-0849a65f2a3f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6d9aa1a73cddc1e5a42ab81eb363b436.jpg" xmlns="">0BhbJ5nRO-EKCZw_dpymgpQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

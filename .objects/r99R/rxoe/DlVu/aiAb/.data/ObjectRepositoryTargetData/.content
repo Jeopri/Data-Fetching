@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1B7ObMHvckKkcQRL5E_FDA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/login.php" CVScreenId="d1599e64-c263-4b72-8f0b-ca891f1160fe" CvElementArea="1025, 468, 83, 31" CvTextArea="1030, 476, 72, 17" CvTextArgument="Log In ei" CvType="Button" DesignTimeRectangle="1027, 470, 79, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='login_submit' tableRow='3' tag='INPUT' /&gt;" Guid="caab2dd0-0e12-459e-a50e-d8da264377ed" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In 登陆' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="be113c66cea93d70f45d6e48b988c9af.jpg" xmlns="">0q9CLJa8Mm0qv408P8zL-fQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

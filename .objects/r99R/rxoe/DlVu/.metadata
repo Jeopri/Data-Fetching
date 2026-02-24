@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Log In 登陆(1)",
+  "Type": "Screen",
+  "Id": "DlVut7GfIkWcsTra6-Ufjw",
+  "Reference": "E4B_cyhHgUac6HTKRpQIbQ/DlVut7GfIkWcsTra6-Ufjw",
+  "ParentRef": "E4B_cyhHgUac6HTKRpQIbQ/rxoeGHcuSUy5Vj0YwPLwSg",
+  "Created": "2026-02-24T11:43:13.5388303Z",
+  "Updated": "2026-02-24T11:43:13.5388303Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

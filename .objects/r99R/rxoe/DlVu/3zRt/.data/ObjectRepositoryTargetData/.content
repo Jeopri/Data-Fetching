@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="10eg5ALFqk6sYJy95REVDw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="b8b50d71-58ed-46a6-8b84-846623f4ba35" CvElementArea="800, 512, 477, 28" CvType="InputBox" DesignTimeRectangle="809, 514, 441, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='688 Transit Warehouse' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='688 Transit Warehouse' /&gt;" Guid="e246ecd2-f0b2-4426-828f-ed6ac696a6b5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b8b50d71-58ed-46a6-8b84-846623f4ba35" CvTextArea="646, 518, 71, 14" CvTextArgument="Branch fb:" CvType="Text" DesignTimeRectangle="644, 510, 151, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' matching:type='fuzzy' fuzzylevel:type='0.0' tag='TD' matching:tag='fuzzy' fuzzylevel:tag='0.0' class='' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Branch 地点:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Branch 地点:' /&gt;" Guid="0ed9e0e7-5754-4f4c-bef4-24fd91187a42" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="43a584545d3635ae5f4cfda03c35dcec.jpg" xmlns="">0Ch4-w2iV-EG1DTi-lJhGVg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Product Transaction Ran…",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "ZaPRwnIb0kOtnYMUj0WtAA",
+  "Reference": "E4B_cyhHgUac6HTKRpQIbQ/ZaPRwnIb0kOtnYMUj0WtAA",
+  "ParentRef": "E4B_cyhHgUac6HTKRpQIbQ/DlVut7GfIkWcsTra6-Ufjw",
+  "Created": "2026-02-24T11:48:13.2863076Z",
+  "Updated": "2026-02-24T11:48:13.2863076Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
